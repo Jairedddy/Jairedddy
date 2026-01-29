@@ -11,7 +11,7 @@ Tip: Replace the placeholders:
 </div>
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=1100&lines=Great+builds+happen+when+humans+stay+crazy+creative+and+let+the+AI+handle+the+heavy+lifting."
+    src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=1100&lines=Great+builds+happen+when+humans+stay+crazy+creative+and+let+AI+handle+the+heavy+lifting."
     alt="typing"
   />
 </p>
